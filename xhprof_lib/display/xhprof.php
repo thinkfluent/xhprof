@@ -40,9 +40,8 @@ require_once $GLOBALS['XHPROF_LIB_ROOT'].'/utils/xhprof_runs.php';
 
 /**
  * Our coding convention disallows relative paths in hrefs.
- * Get the base URL path from the SCRIPT_NAME.
  */
-$base_path = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
+$base_path = '/xhprof';
 
 
 /**
